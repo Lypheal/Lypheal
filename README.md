@@ -1,4 +1,5 @@
-- 👋 Hi, I’m @Lypheal!
-- 👀 I’m interested in NFTs and blockchains. 
-- 🌱 I’m currently learning about NFTs.
-- 📫 You can contact me on my Discord at bhavya
+- 👋 Hi, I’m Bhavya (@lypheal)!
+- 🎓 I’m studying Computer Science (Dual Degree) at IIT Delhi.
+- 👀 I’m interested in quantitative finance, investing and startups.
+- 🌱 I’m currently learning about financial markets and business valuation.
+- 📫 You can contact me on Discord at bhavya.
